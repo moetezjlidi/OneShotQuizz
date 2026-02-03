@@ -1,0 +1,60 @@
+title Faire une tentative de quiz
+
+participant Utilisateur connecté
+
+
+participant Page quiz
+
+participant Page liste quiz
+participant Page principale 
+participant Serveur
+
+
+participant Tentative
+
+
+Utilisateur connecté->Page principale:1.1 Clique sur "Quiz"
+Page principale->Serveur:1.2 Demande la liste des quiz publiés
+destroy Page principale
+Serveur-->*Page liste quiz:1.3 Retourne la liste des quiz publiés
+Page liste quiz->Utilisateur connecté:1.4 Affiche la page contenant la liste des quiz disponibles
+Utilisateur connecté->Page liste quiz:2.1 Clique sur "Commencer le quiz"
+Page liste quiz->Serveur:2.2 Demande le quiz
+destroy Page liste quiz
+Serveur-->*Tentative:2.3 Crée une tentative
+Serveur-->*Page quiz:2.4 Retourne le quiz
+Page quiz->Utilisateur connecté: 2.5 Affiche la première question
+loop
+   alt Première question
+    Utilisateur connecté -> Page quiz: 3.1 Choisit une réponse
+    Utilisateur connecté -> Page quiz: 3.2 Clique sur "Suivant"
+    Page quiz --> Utilisateur connecté: 3.3 Affiche la question suivante
+  else Question intermédiaire
+    opt 
+     Utilisateur connecté -> Page quiz: 4.1 Choisit une réponse
+      Utilisateur connecté -> Page quiz: 4.2 Clique sur "Suivant"
+    Page quiz --> Utilisateur connecté: 4.3 Affiche la question suivante
+    end
+    opt 
+       Utilisateur connecté -> Page quiz: 5.1 Clique sur "Précédent"
+      Page quiz --> Utilisateur connecté: 5.2 Affiche la question précédente
+    end
+  else Dernière question
+    opt 
+       Utilisateur connecté -> Page quiz: 6.1 Clique sur "Précédent"
+      Page quiz --> Utilisateur connecté: 6.2 Affiche la question précédente
+    end
+    opt 
+      Utilisateur connecté->Page quiz:7.1 Choisis une réponse
+      Utilisateur connecté->Page quiz:7.2 Clique sur "Terminer le quiz"
+    end
+  end
+end
+Page quiz->Serveur:7.3 Demande la fin du quiz
+Serveur-->Tentative:7.4 Finalise la tentative 
+Serveur-->Page quiz:7.5 Renvoie les résultats liés à la tentative
+Page quiz->Utilisateur connecté:7.6 Affiche les résultats
+destroy Utilisateur connecté
+destroy Page quiz
+destroy Serveur
+destroy Tentative

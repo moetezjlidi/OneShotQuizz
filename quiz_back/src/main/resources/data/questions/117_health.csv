@@ -1,0 +1,4 @@
+quizId,user,text,questionType,options
+17,MoetezJ,Le cœur est un muscle.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":true},{""text"":""Faux"",""isCorrect"":false}]"
+17,MoetezJ,Quel nutriment apporte principalement de l’énergie ?,MULTIPLE_CHOICE,"[{""text"":""Glucides"",""isCorrect"":true},{""text"":""Vitamines"",""isCorrect"":false},{""text"":""Eau"",""isCorrect"":false}]"
+17,MoetezJ,Boire trop d’eau est toujours sans danger.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":false},{""text"":""Faux"",""isCorrect"":true}]"

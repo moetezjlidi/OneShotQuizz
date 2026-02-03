@@ -1,0 +1,4 @@
+quizId,user,text,questionType,options
+13,ThomasC,0 est un nombre pair.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":true},{""text"":""Faux"",""isCorrect"":false}]"
+13,ThomasC,Combien font 7 × 8 ?,MULTIPLE_CHOICE,"[{""text"":""54"",""isCorrect"":false},{""text"":""56"",""isCorrect"":true},{""text"":""64"",""isCorrect"":false}]"
+13,ThomasC,π est un nombre rationnel.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":false},{""text"":""Faux"",""isCorrect"":true}]"

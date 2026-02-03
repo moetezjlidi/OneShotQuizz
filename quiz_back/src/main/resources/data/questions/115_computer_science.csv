@@ -1,0 +1,4 @@
+quizId,user,text,questionType,options
+16,RedaY,Java est un langage compilé.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":true},{""text"":""Faux"",""isCorrect"":false}]"
+16,RedaY,Quel est le rôle d’un système d’exploitation ?,MULTIPLE_CHOICE,"[{""text"":""Gérer le matériel"",""isCorrect"":true},{""text"":""Créer des sites web"",""isCorrect"":false},{""text"":""Compiler du Java"",""isCorrect"":false}]"
+16,RedaY,HTML est un langage de programmation.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":false},{""text"":""Faux"",""isCorrect"":true}]"

@@ -1,0 +1,4 @@
+quizId,user,text,questionType,options
+18,Etoiles,L’école est obligatoire en France jusqu’à 16 ans.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":true},{""text"":""Faux"",""isCorrect"":false}]"
+18,Etoiles,Quel diplôme vient après la licence ?,MULTIPLE_CHOICE,"[{""text"":""Master"",""isCorrect"":true},{""text"":""Doctorat"",""isCorrect"":false},{""text"":""BTS"",""isCorrect"":false}]"
+18,Etoiles,Un doctorat se prépare généralement en 1 an.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":false},{""text"":""Faux"",""isCorrect"":true}]"

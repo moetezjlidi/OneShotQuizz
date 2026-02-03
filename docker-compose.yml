@@ -1,0 +1,25 @@
+services:
+  backend:
+    container_name: quiz-backend
+    build:
+      context: ./quiz_back
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./quiz_back:/app
+      - /app/target
+    restart: unless-stopped
+
+  frontend:
+    container_name: quiz-frontend
+    build:
+      context: ./quiz_front
+    ports:
+      - "5173:5173"
+    volumes:
+      - ./quiz_front:/app
+      - /app/node_modules
+    env_file:
+      - ./quiz_front/.env.docker
+    depends_on:
+      - backend

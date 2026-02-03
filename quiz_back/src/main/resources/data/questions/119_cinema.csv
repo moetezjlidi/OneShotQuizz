@@ -1,0 +1,4 @@
+quizId,user,text,questionType,options
+20,Etoiles,Le film Titanic est sorti en 1997.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":true},{""text"":""Faux"",""isCorrect"":false}]"
+20,Etoiles,Qui a réalisé Inception ?,MULTIPLE_CHOICE,"[{""text"":""Nolan"",""isCorrect"":true},{""text"":""Spielberg"",""isCorrect"":false},{""text"":""Cameron"",""isCorrect"":false}]"
+20,Etoiles,Les Oscars existent depuis plus de 100 ans.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":false},{""text"":""Faux"",""isCorrect"":true}]"

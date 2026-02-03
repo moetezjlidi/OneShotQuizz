@@ -1,0 +1,6 @@
+quizId,user,text,questionType,options
+4,RedaY,La bouillabaisse est originaire de,MULTIPLE_CHOICE,"[{""text"":""Montpellier"",""isCorrect"":false},{""text"":""Nice"",""isCorrect"":false},{""text"":""Marseille"",""isCorrect"":true},{""text"":""Paris"",""isCorrect"":false}]"
+4,RedaY,La Pizza Margherita est originaire de,MULTIPLE_CHOICE,"[{""text"":""Margarita"",""isCorrect"":false},{""text"":""Venise"",""isCorrect"":false},{""text"":""Rome"",""isCorrect"":false},{""text"":""Naples"",""isCorrect"":true}]"
+4,RedaY,Le ramen est originaire de,MULTIPLE_CHOICE,"[{""text"":""Tokyo"",""isCorrect"":true},{""text"":""Osaka"",""isCorrect"":false},{""text"":""Kyoto"",""isCorrect"":false},{""text"":""Nara"",""isCorrect"":false}]"
+4,RedaY,Le fish and chips est originaire de Liverpool,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":false},{""text"":""Faux"",""isCorrect"":true}]"
+4,RedaY,Le couscous est originaire d'Alger,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":true},{""text"":""Faux"",""isCorrect"":false}]"

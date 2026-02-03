@@ -1,0 +1,5 @@
+quizId,user,text,questionType,options
+5,MoetezJ,Le micro-onde a été inventé après qu’une barre chocolatée fondit dans la poche d’un ingénieur.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":true},{""text"":""Faux"",""isCorrect"":false}]"
+5,MoetezJ,Le téléphone a d’abord été rejeté car jugé trop intime pour les conversations publiques.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":false},{""text"":""Faux"",""isCorrect"":true}]"
+5,MoetezJ,La machine à écrire a été inventée pour aider les médecins à écrire plus lisiblement.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":false},{""text"":""Faux"",""isCorrect"":true}]"
+5,MoetezJ,Le Post-it est né d’une colle ratée jugée trop faible pour un usage industriel.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":true},{""text"":""Faux"",""isCorrect"":false}]"

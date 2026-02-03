@@ -1,0 +1,4 @@
+quizId,user,text,questionType,options
+9,Kameto,La Coupe du Monde de football a lieu tous les 4 ans.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":true},{""text"":""Faux"",""isCorrect"":false}]"
+9,Kameto,Quel sport pratique Rafael Nadal ?,MULTIPLE_CHOICE,"[{""text"":""Tennis"",""isCorrect"":true},{""text"":""Football"",""isCorrect"":false},{""text"":""Golf"",""isCorrect"":false}]"
+9,Kameto,Le marathon mesure exactement 42.195 km.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":true},{""text"":""Faux"",""isCorrect"":false}]"

@@ -1,0 +1,7 @@
+quizId,user,text,questionType,options
+3,ThomasC,Quels champions sont considérés comme des assassins ?,MULTIPLE_CHOICE,"[{""text"":""Akali"",""isCorrect"":true},{""text"":""Katarina"",""isCorrect"":true},{""text"":""Zed"",""isCorrect"":true},{""text"":""Ashe"",""isCorrect"":false}]"
+3,ThomasC,Qui a le plus de titre de champion du monde ?,MULTIPLE_CHOICE,"[{""text"":""SKT T1"",""isCorrect"":false},{""text"":""T1"",""isCorrect"":false},{""text"":""Faker"",""isCorrect"":true}]"
+3,ThomasC,Caps est le joueur européen le plus titré.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":true},{""text"":""Faux"",""isCorrect"":false}]"
+3,ThomasC,Quels personnages n'ont jamais été rework ?,MULTIPLE_CHOICE,"[{""text"":""Dr.Mundo"",""isCorrect"":false},{""text"":""Camille"",""isCorrect"":true},{""text"":""Warwick"",""isCorrect"":false},{""text"":""Yunara"",""isCorrect"":true}]"
+3,ThomasC,Si une équipe a 3 kills en premier et détruit la première tourelle elle débloque les bottes améliorées.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":true},{""text"":""Faux"",""isCorrect"":false}]"
+3,ThomasC,Quelle groupe de streamer est parti au Brésil pour grind le ladder brésilien ?,MULTIPLE_CHOICE,"[{""text"":""La KTV"",""isCorrect"":false},{""text"":""Les OG'S"",""isCorrect"":true},{""text"":""OTP"",""isCorrect"":false},{""text"":""Solary"",""isCorrect"":false}]"

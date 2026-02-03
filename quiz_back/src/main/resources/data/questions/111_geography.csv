@@ -1,0 +1,4 @@
+quizId,user,text,questionType,options
+12,Etoiles,Le Nil est le fleuve le plus long du monde.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":false},{""text"":""Faux"",""isCorrect"":true}]"
+12,Etoiles,Quelle est la capitale du Canada ?,MULTIPLE_CHOICE,"[{""text"":""Toronto"",""isCorrect"":false},{""text"":""Ottawa"",""isCorrect"":true},{""text"":""Montréal"",""isCorrect"":false}]"
+12,Etoiles,L’Australie est à la fois un pays et un continent.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":true},{""text"":""Faux"",""isCorrect"":false}]"

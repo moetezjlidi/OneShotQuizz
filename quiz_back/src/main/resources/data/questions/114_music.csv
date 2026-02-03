@@ -1,0 +1,4 @@
+quizId,user,text,questionType,options
+15,Kameto,Beethoven est devenu sourd.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":true},{""text"":""Faux"",""isCorrect"":false}]"
+15,Kameto,Quel groupe a chanté Bohemian Rhapsody ?,MULTIPLE_CHOICE,"[{""text"":""Queen"",""isCorrect"":true},{""text"":""Beatles"",""isCorrect"":false},{""text"":""ABBA"",""isCorrect"":false}]"
+15,Kameto,Le solfège est obligatoire pour être musicien.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":false},{""text"":""Faux"",""isCorrect"":true}]"

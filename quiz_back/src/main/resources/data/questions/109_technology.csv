@@ -1,0 +1,4 @@
+quizId,user,text,questionType,options
+10,RedaY,Internet et le Web sont la même chose.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":false},{""text"":""Faux"",""isCorrect"":true}]"
+10,RedaY,Quel langage est principalement utilisé pour Android ?,MULTIPLE_CHOICE,"[{""text"":""Kotlin"",""isCorrect"":true},{""text"":""Swift"",""isCorrect"":false},{""text"":""PHP"",""isCorrect"":false}]"
+10,RedaY,Le premier iPhone est sorti en 2007.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":true},{""text"":""Faux"",""isCorrect"":false}]"

@@ -1,0 +1,4 @@
+quizId,user,text,questionType,options
+8,Etoiles,L’eau bout toujours à 100°C.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":false},{""text"":""Faux"",""isCorrect"":true}]"
+8,Etoiles,Quelle planète possède des anneaux visibles ?,MULTIPLE_CHOICE,"[{""text"":""Mars"",""isCorrect"":false},{""text"":""Saturne"",""isCorrect"":true},{""text"":""Vénus"",""isCorrect"":false}]"
+8,Etoiles,Les humains partagent plus de 95% de leur ADN.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":true},{""text"":""Faux"",""isCorrect"":false}]"

@@ -1,0 +1,5 @@
+username,quizId,answers
+Kameto,1,"[{""questionId"":1,""selectedOptionIds"":[1]},{""questionId"":2,""selectedOptionIds"":[4]},{""questionId"":3,""selectedOptionIds"":[5,7,8]},{""questionId"":4,""selectedOptionIds"":[9]},{""questionId"":5,""selectedOptionIds"":[13]},{""questionId"":6,""selectedOptionIds"":[15]}]"
+RedaY,1,"[{""questionId"":1,""selectedOptionIds"":[1]},{""questionId"":2,""selectedOptionIds"":[4]},{""questionId"":3,""selectedOptionIds"":[5,7]},{""questionId"":4,""selectedOptionIds"":[10]},{""questionId"":5,""selectedOptionIds"":[13]},{""questionId"":6,""selectedOptionIds"":[15]}]"
+MoetezJ,1,"[{""questionId"":1,""selectedOptionIds"":[1]},{""questionId"":2,""selectedOptionIds"":[3]},{""questionId"":3,""selectedOptionIds"":[5,7]},{""questionId"":4,""selectedOptionIds"":[10]},{""questionId"":5,""selectedOptionIds"":[13]},{""questionId"":6,""selectedOptionIds"":[15]}]"
+Etoiles,1,"[{""questionId"":1,""selectedOptionIds"":[2]},{""questionId"":2,""selectedOptionIds"":[3]},{""questionId"":3,""selectedOptionIds"":[6,8]},{""questionId"":4,""selectedOptionIds"":[9]},{""questionId"":5,""selectedOptionIds"":[13]},{""questionId"":6,""selectedOptionIds"":[15]}]"

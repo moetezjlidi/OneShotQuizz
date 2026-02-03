@@ -1,0 +1,4 @@
+quizId,user,text,questionType,options
+11,MoetezJ,La Joconde est exposée au Louvre.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":true},{""text"":""Faux"",""isCorrect"":false}]"
+11,MoetezJ,Qui a peint Guernica ?,MULTIPLE_CHOICE,"[{""text"":""Picasso"",""isCorrect"":true},{""text"":""Dalí"",""isCorrect"":false},{""text"":""Goya"",""isCorrect"":false}]"
+11,MoetezJ,Michel-Ange était aussi architecte.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":true},{""text"":""Faux"",""isCorrect"":false}]"

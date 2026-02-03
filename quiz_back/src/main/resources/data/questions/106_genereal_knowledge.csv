@@ -1,0 +1,4 @@
+quizId,user,text,questionType,options
+7,Etoiles,La tour Eiffel devait être démontée après l’Exposition universelle.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":true},{""text"":""Faux"",""isCorrect"":false}]"
+7,Etoiles,Quel est le plus grand océan ?,MULTIPLE_CHOICE,"[{""text"":""Atlantique"",""isCorrect"":false},{""text"":""Pacifique"",""isCorrect"":true},{""text"":""Indien"",""isCorrect"":false}]"
+7,Etoiles,Le miel ne se périme jamais.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":true},{""text"":""Faux"",""isCorrect"":false}]"

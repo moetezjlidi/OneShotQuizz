@@ -1,0 +1,21 @@
+id,creator,title,description,time_limit,category,status,nb_vote
+1,ThomasC,Commandes git,Teste ta connaissance des commandes git,300,COMPUTER_SCIENCE,PUBLISHED,4
+2,RedaY,Fausses et vrais anecdotes sur le monde du cinéma,Seras-tu déceler le vrai du faux,600,MOVIES,PUBLISHED,1
+3,ThomasC,League of Legends,Quiz facile mais auras-tu le temps de répondre à toutes les question ?,60,GAMING,PUBLISHED,1
+4,RedaY,Ville d'origine des plats connus,Teste tes connaissances culinaires et géographiques,300,GEOGRAPHY,PUBLISHED,1
+5,MoetezJ,Inventions,Attention les questions sont farfelues,600,HISTORY,PUBLISHED,1
+6,MoetezJ,Arts en tout genre,L'Art avec un grand A,180,ART,PUBLISHED,2
+7,Etoiles,Culture générale,Teste tes connaissances sur des faits étonnants et variés,300,GENERAL_KNOWLEDGE,PUBLISHED,0
+8,Etoiles,Sciences fondamentales,Physique biologie et espace en questions,300,SCIENCE,PUBLISHED,0
+9,Kameto,Sport et records,Des règles aux exploits sportifs,180,SPORTS,PUBLISHED,0
+10,RedaY,Technologies modernes,Internet langages et innovations,240,TECHNOLOGY,DRAFT,0
+11,MoetezJ,Art en tout genre,Peinture sculpture et artistes,180,ART,PUBLISHED,0
+12,Etoiles,Géographie mondiale,Pays capitales et curiosités géographiques,300,GEOGRAPHY,PUBLISHED,0
+13,ThomasC,Mathématiques simples,Logique chiffres et raisonnements,180,MATHEMATICS,DRAFT,0
+14,Kameto,Pop culture,Films séries et icônes populaires,240,POP_CULTURE,DRAFT,0
+15,Kameto,Musique & légendes,Des classiques aux tubes modernes,240,MUSIC,PUBLISHED,0
+16,RedaY,Informatique & code,Programmation et concepts clés,300,COMPUTER_SCIENCE,PUBLISHED,0
+17,MoetezJ,Santé & corps humain,Bien-être nutrition et biologie humaine,240,HEALTH,DRAFT,0
+18,Etoiles,Éducation & études,Système scolaire et diplômes,180,EDUCATION,PUBLISHED,0
+19,Etoiles,Histoire du monde,Événements et idées qui ont marqué l’Histoire,300,HISTORY,PUBLISHED,0
+20,Etoiles,Cinéma et films cultes,Hollywood réalisateurs et anecdotes,300,MOVIES,DRAFT,0

@@ -1,0 +1,7 @@
+quizId,user,text,questionType,options
+1,ThomasC,Pour créer un dépôt local on utilise la commande git init ?,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":true},{""text"":""Faux"",""isCorrect"":false}]"
+1,ThomasC,Pour créer et ajouter un fichier au dépôt local on peut utiliser git touch -a toto.txt?,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":false},{""text"":""Faux"",""isCorrect"":true}]"
+1,ThomasC,Quelles commandes existent ?,MULTIPLE_CHOICE,"[{""text"":""git checkout"",""isCorrect"":true},{""text"":""git touch"",""isCorrect"":false},{""text"":""git cherry-pick"",""isCorrect"":true},{""text"":""git apple-pick"",""isCorrect"":false}]"
+1,ThomasC,Pour changer de branche on utilise git branch switch name ?,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":false},{""text"":""Faux"",""isCorrect"":true}]"
+1,ThomasC,Quel est le nom de l'alias Git créé pendant un TP2 d'AGL qui permet de supprimer totalement les modifications qui ont été stagées dans l'index uniquement ?,MULTIPLE_CHOICE,"[{""text"":""explosion"",""isCorrect"":false},{""text"":""nuclear"",""isCorrect"":false},{""text"":""nuke"",""isCorrect"":true}]"
+1,ThomasC,git checkout est la commande préférée de Nicolas HOAREAU ?,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":false},{""text"":""Faux"",""isCorrect"":true}]"

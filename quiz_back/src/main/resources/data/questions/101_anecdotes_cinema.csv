@@ -1,0 +1,6 @@
+quizId,user,text,questionType,options
+2,RedaY,Au lieu de faire appel à des effets spéciaux Tim Burton a fait dresser 40 écureuils à casser des noisettes pour Charlie et la chocolaterie.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":true},{""text"":""Faux"",""isCorrect"":false}]"
+2,RedaY,Dans Iron Man et Avengers J.A.R.V.I.S est l'acronyme de "Just A Very Intelligent System",TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":true},{""text"":""Faux"",""isCorrect"":false}]"
+2,RedaY,Le premier Oscar était en chocolat pour réduire les coûts de la cérémonie.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":false},{""text"":""Faux"",""isCorrect"":true}]"
+2,RedaY,Charlie Chaplin a perdu un concours de sosies de Charlie Chaplin,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":true},{""text"":""Faux"",""isCorrect"":false}]"
+2,RedaY,En 2002 Steven Spielberg a enfin terminé son cursus universitaire après une pause de 33 ans. Il a rendu La Liste de Schindler comme projet de fin d'études.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":true},{""text"":""Faux"",""isCorrect"":false}]"

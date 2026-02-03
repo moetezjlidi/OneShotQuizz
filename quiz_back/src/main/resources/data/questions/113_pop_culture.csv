@@ -1,0 +1,4 @@
+quizId,user,text,questionType,options
+14,Kameto,Harry Potter a été écrit par J.K. Rowling.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":true},{""text"":""Faux"",""isCorrect"":false}]"
+14,Kameto,Quel super-héros est surnommé l’Homme d’Acier ?,MULTIPLE_CHOICE,"[{""text"":""Batman"",""isCorrect"":false},{""text"":""Superman"",""isCorrect"":true},{""text"":""Thor"",""isCorrect"":false}]"
+14,Kameto,Star Wars est sorti avant Star Trek.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":true},{""text"":""Faux"",""isCorrect"":false}]"

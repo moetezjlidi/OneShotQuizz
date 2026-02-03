@@ -1,0 +1,9 @@
+package m2.agl.quiz.repository;
+
+import m2.agl.quiz.model.User;
+import org.springframework.data.jpa.repository.JpaRepository;
+import java.util.Optional;
+
+public interface UserRepository extends JpaRepository<User, Long> {
+    Optional<User> findByUsername(String username);
+}

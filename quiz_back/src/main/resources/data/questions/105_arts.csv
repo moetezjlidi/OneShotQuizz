@@ -1,0 +1,7 @@
+quizId,user,text,questionType,options
+6,MoetezJ,La Joconde n’a jamais quitté l’Europe avant le XXᵉ siècle,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":false},{""text"":""Faux"",""isCorrect"":true}]"
+6,MoetezJ,Le plafond de la chapelle Sixtine a été peint par Michel-Ange allongé sur le dos.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":false},{""text"":""Faux"",""isCorrect"":true}]"
+6,MoetezJ,Quel artiste a peint Guernica ?,MULTIPLE_CHOICE,"[{""text"":""Salvador Dalí"",""isCorrect"":false},{""text"":""Pablo Picasso"",""isCorrect"":true},{""text"":""Joan Miró"",""isCorrect"":false},{""text"":""Francisco Goya"",""isCorrect"":false}]"
+6,MoetezJ,Quelle affirmation est fausse ?,MULTIPLE_CHOICE,"[{""text"":""Léonard de Vinci écrivait souvent en miroir"",""isCorrect"":false},{""text"":""La sculpture Le Penseur représente Dante"",""isCorrect"":true},{""text"":""Les statues grecques antiques étaient colorées"",""isCorrect"":false},{""text"":""Le Louvre était à l’origine une forteresse"",""isCorrect"":false}]"
+6,MoetezJ,Vincent Van Gogh n’a vendu qu’un seul tableau de son vivant.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":true},{""text"":""Faux"",""isCorrect"":false}]"
+6,MoetezJ,Le mouvement impressionniste tire son nom d’un tableau de Monet.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":true},{""text"":""Faux"",""isCorrect"":false}]"

@@ -1,0 +1,4 @@
+quizId,user,text,questionType,options
+19,Etoiles,Napoléon était corse.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":true},{""text"":""Faux"",""isCorrect"":false}]"
+19,Etoiles,En quelle année a débuté la Révolution française ?,MULTIPLE_CHOICE,"[{""text"":""1776"",""isCorrect"":false},{""text"":""1789"",""isCorrect"":true},{""text"":""1815"",""isCorrect"":false}]"
+19,Etoiles,Les pyramides ont été construites par des esclaves.,TRUE_FALSE,"[{""text"":""Vrai"",""isCorrect"":false},{""text"":""Faux"",""isCorrect"":true}]"

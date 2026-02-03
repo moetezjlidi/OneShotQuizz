@@ -1,0 +1,26 @@
+title Publier un quiz
+
+participant Utilisateur connecté
+
+participant Page mes quiz
+
+participant Page principale
+
+participant Serveur
+
+participant Quiz
+
+Utilisateur connecté->Page principale: 1.1 Clique sur "Mes quiz"
+Page principale->Serveur:1.2 Demande la liste des quiz de l'utilisateur
+Serveur-->*Page mes quiz:1.3 Renvoie la liste des quiz de l'utilisateur
+destroy Page principale
+Page mes quiz->Utilisateur connecté:1.4 Affiche la liste des quiz de l'utilisateur
+Utilisateur connecté->Page mes quiz:2.1 Clique sur "Publier" sur un quiz au statut "Brouillon"
+Page mes quiz->Serveur:2.2 Demande de changer le statut du quiz
+Serveur-->*Quiz:2.3 Change le statut du quiz
+Serveur-->Page mes quiz:2.4 Renvoie la liste des quiz de l'utilisateur mise à jour
+Page mes quiz->Utilisateur connecté:2.5 Affiche la liste des quiz de l'utilisateur mise à jour
+destroy Utilisateur connecté
+destroy Page mes quiz
+destroy Serveur
+destroy Quiz

@@ -1,0 +1,64 @@
+title Créer et publier un quiz
+
+participant Utilisateur connecté
+
+participant Page quiz
+
+participant Page création quiz
+
+participant Page mes quiz
+
+participant Page principale
+
+participant Serveur
+
+participant Quiz
+
+Utilisateur connecté->Page principale:1.1 Clique sur "Mes quiz"
+Page principale->Serveur:1.2 Demande la liste\ndes quiz de l'utilisateur
+destroy Page principale
+Serveur-->*Page mes quiz:1.3 Renvoie la liste\ndes quiz de l'utilisateur
+Page mes quiz->Utilisateur connecté:1.4 Affiche la page contenant les quiz de l'utilisateur
+Utilisateur connecté->Page mes quiz:2.1 Clique sur "Créer un nouveau quiz"
+Page mes quiz-->*Page création quiz:2.2 Ouvre la page \nde création d'un quiz
+destroy Page mes quiz
+Page création quiz->Utilisateur connecté:2.3 Affiche le formulaire de création de quiz
+Utilisateur connecté->Page création quiz:3.1 Complète et valide le formulaire
+Page création quiz->Serveur:3.2 Demande la création d'un quiz
+destroy Page création quiz
+Serveur-->*Quiz:3.3 Créé un quiz\nau status "Brouillon"
+Serveur-->*Page quiz:3.4 Renvoie le quiz
+Page quiz->Utilisateur connecté:3.5 Affiche la page du quiz
+loop
+  opt
+    Utilisateur connecté->Page quiz:4.1.1 Clique sur ajouter une question
+    Page quiz-->Utilisateur connecté:4.1.2 Affiche le formulaire d'ajout de question
+    Utilisateur connecté->Page quiz:4.1.3 Complète et valide le formulaire
+    Page quiz->Serveur:4.1.4 Demande la création de la question
+    Serveur-->Quiz:4.1.5 Ajoute la\nquestion au quiz
+    Serveur-->Page quiz:4.1.6 Renvoie le quiz mis à jour
+    Page quiz->Utilisateur connecté:4.1.7 Affiche la page de quiz avec la nouvelle question
+  end
+  opt
+    Utilisateur connecté->Page quiz:4.2.1 Clique sur éditer une question
+    Page quiz-->Utilisateur connecté:4.2.2 Affiche le formulaire\nde modification de question
+    Utilisateur connecté->Page quiz:4.2.3 Complète et valide le formulaire
+    Page quiz->Serveur:4.2.4 Demande la modification de la question
+    Serveur-->Quiz:4.2.5 Modifie la question
+    Serveur-->Page quiz:4.2.6 Renvoie le quiz mis à jour
+    Page quiz->Utilisateur connecté:4.2.7 Affiche la page de\nquiz avec la question modifiée
+  end 
+  opt
+    Utilisateur connecté->Page quiz:4.3.1 Clique sur supprimer une question
+    Page quiz->Serveur:4.3.2 Demande la suppression de la question
+    Serveur-->Quiz:4.3.3 Supprime la question
+    Serveur-->Page quiz:4.3.4 Renvoie le quiz mis à jour
+    Page quiz->Utilisateur connecté:4.3.5 Affiche la page de\nquiz sans la question supprimée
+  end
+
+destroy Utilisateur connecté
+destroy Page mes quiz
+destroy Page quiz
+destroy Serveur
+destroy Quiz
+end
