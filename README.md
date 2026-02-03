@@ -43,6 +43,6 @@ Vous pouvez également créer un nouveau compte si vous le souhaitez.
 PARTICIPANTS
 ========================
 
-- JLIDI Moetez : moetez.jlidi@etu.univ-amu.fr
+- JLIDI Moetez : moetez.jlidi@gmail.com
 - CELESCHI Thomas : thomas.celeschi@etu.univ-amu.fr
 - YAHIAOUI Reda : reda.yahiaoui@etu.univ-amu.fr
